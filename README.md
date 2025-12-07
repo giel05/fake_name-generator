@@ -1,0 +1,1 @@
+This code generate 100 random names
