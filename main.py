@@ -10,7 +10,7 @@ fake = Faker()
 
 fake_names = []
 
-for i in range(10):
+for i in range(50):
     fake_names.append(fake.name())
 
 
